@@ -1,0 +1,9 @@
+{
+  "name": "Capacity",
+  "description": "The YouTube model for browser extensions. Monetized.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

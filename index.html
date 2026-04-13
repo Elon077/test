@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spline 3D Experience</title>
+
+  <!-- Preload from the capacity project public folder -->
+  <link rel="preload" href="./capacity (5)/public/scene.splinecode" as="fetch" crossorigin>
+
+  <!-- Load Spline viewer component -->
+  <script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { overflow: auto !important; background: #0a0a0a; font-family: sans-serif; color: white; }
+    .spline-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; contain: strict; }
+    spline-viewer { width: 100%; height: 100%; display: block; }
+    .content { position: relative; z-index: 1; padding: 50px; pointer-events: none; }
+    h1 { font-size: 3rem; pointer-events: auto; }
+    spline-viewer::part(logo) { display: none; }
+  </style>
+</head>
+<body>
+  <div class="spline-container">
+    <spline-viewer 
+      id="viewer"
+      url="./capacity (5)/public/scene.splinecode"
+      events-target="global"
+      background="transparent">
+    </spline-viewer>
+  </div>
+  <main class="content">
+    <h1>3D Model Ready</h1>
+    <p>Transparency enabled. Model is loading from the capacity public folder.</p>
+  </main>
+</body>
+</html>
